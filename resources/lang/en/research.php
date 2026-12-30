@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'title' => 'Research',
+    'intro' => 'The Automatio agent searches the web, opens public pages and answers with the sources.',
+    'no_key' => 'No API key is set. Add AUTOMATIO_API_KEY to the environment of the app.',
+    'saved' => 'Saved into the entry.',
+    'sent' => 'Only the text in the form goes to automatio.ai, nothing else from this app.',
+    'panel' => [
+        'research' => 'Research a question',
+        'draft' => 'Write a draft',
+        'check' => 'Check a text',
+        'read' => 'Read a page',
+        'researchHint' => 'What do you want to know? Name everything the agent needs, it does not see your app.',
+        'draftHint' => 'What should the text be about, and for whom?',
+        'checkHint' => 'Paste the text whose statements should be checked.',
+        'start' => 'Start',
+        'working' => 'The agent is working. This can take a few minutes. You can leave this page and come back.',
+        'starting' => 'Starting',
+        'reading' => 'Reading the page',
+        'lost' => 'The connection was lost. The task keeps running.',
+        'again' => 'Try again',
+        'copy' => 'Copy',
+        'copied' => 'Copied',
+        'save' => 'Save into the entry',
+        'saving' => 'Saving',
+        'open' => 'Open the entry',
+        'fresh' => 'New question',
+        'credits' => 'credits spent',
+        'note' => 'An AI wrote this. Check the sources before you use it.',
+    ],
+];

@@ -1,0 +1,9 @@
+.automatio-research .automatio-desk { max-width: none; }
+[data-bs-theme="dark"] .automatio-desk__kind, [data-bs-theme="dark"] .automatio-desk__button,
+[data-bs-theme="dark"] .automatio-desk__text, [data-bs-theme="dark"] .automatio-desk__answer:not(:empty) { border-color: #4a5464; background: transparent; color: inherit; }
+[data-bs-theme="dark"] .automatio-desk__kind:hover, [data-bs-theme="dark"] .automatio-desk__button:hover { background: rgba(255, 255, 255, .08); color: inherit; }
+[data-bs-theme="dark"] .automatio-desk__kind[aria-pressed="true"], [data-bs-theme="dark"] .automatio-desk__button--main,
+[data-bs-theme="dark"] .automatio-desk__button--main:hover { border-color: #e6e9ee; background: #e6e9ee; color: #1c2330; }
+[data-bs-theme="dark"] .automatio-desk__answer a { color: #8ab4f8; }
+[data-bs-theme="dark"] .automatio-desk__note { color: #a6b0bf; }
+[data-bs-theme="dark"] .automatio-desk__answer th, [data-bs-theme="dark"] .automatio-desk__answer td { border-color: #4a5464; }

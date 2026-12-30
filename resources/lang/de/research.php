@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'title' => 'Recherche',
+    'intro' => 'Der Automatio-Agent sucht im Web, öffnet öffentliche Seiten und antwortet mit den Quellen.',
+    'no_key' => 'Es ist kein API-Schlüssel eingetragen. Setzen Sie AUTOMATIO_API_KEY in der Umgebung der App.',
+    'saved' => 'In den Eintrag gespeichert.',
+    'sent' => 'Nur der Text im Formular geht an automatio.ai, sonst nichts aus dieser App.',
+    'panel' => [
+        'research' => 'Frage recherchieren',
+        'draft' => 'Entwurf schreiben',
+        'check' => 'Text prüfen',
+        'read' => 'Seite lesen',
+        'researchHint' => 'Was möchten Sie wissen? Nennen Sie alles, was der Agent braucht. Er sieht Ihre App nicht.',
+        'draftHint' => 'Worum soll es im Artikel gehen, und für wen ist er?',
+        'checkHint' => 'Fügen Sie den Text ein, dessen Aussagen geprüft werden sollen.',
+        'start' => 'Starten',
+        'working' => 'Der Agent arbeitet. Das kann einige Minuten dauern. Sie können diese Seite verlassen und später zurückkommen.',
+        'starting' => 'Wird gestartet',
+        'reading' => 'Die Seite wird gelesen',
+        'lost' => 'Die Verbindung ist abgebrochen. Die Aufgabe läuft weiter.',
+        'again' => 'Erneut versuchen',
+        'copy' => 'Kopieren',
+        'copied' => 'Kopiert',
+        'save' => 'In den Eintrag speichern',
+        'saving' => 'Wird gespeichert',
+        'open' => 'Eintrag öffnen',
+        'fresh' => 'Neue Frage',
+        'credits' => 'Credits verbraucht',
+        'note' => 'Das hat eine KI geschrieben. Prüfen Sie die Quellen, bevor Sie es veröffentlichen.',
+    ],
+];

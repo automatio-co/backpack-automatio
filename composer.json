@@ -1,0 +1,18 @@
+{
+    "name": "automatio/backpack-automatio",
+    "description": "A research operation for Backpack for Laravel: ask the Automatio agent about an entry, read the answer with its sources, save it into the entry",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["backpack", "backpack-addon", "laravel", "ai", "agent", "research", "automatio"],
+    "homepage": "https://github.com/automatio-co/backpack-automatio",
+    "authors": [{ "name": "Automatio", "email": "support@automatio.ai", "homepage": "https://automatio.ai" }],
+    "support": { "email": "support@automatio.ai", "issues": "https://github.com/automatio-co/backpack-automatio/issues" },
+    "require": {
+        "php": "^8.2",
+        "automatio/automatio-php": "^1.1",
+        "automatio/laravel-automatio": "^1.0",
+        "backpack/crud": "^6.8 || ^7.0"
+    },
+    "autoload": { "psr-4": { "Automatio\\Backpack\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Automatio\\Backpack\\AutomatioBackpackServiceProvider"] } }
+}
